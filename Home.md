@@ -7,6 +7,6 @@ Para compilar, usar
 
 Ejecutar con
 
-> ./XOX
+> ./XOX2
 
 Enojy!
